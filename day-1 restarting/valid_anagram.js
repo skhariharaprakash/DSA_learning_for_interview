@@ -1,3 +1,4 @@
+// this is hash map frequency map
 function anagram(s, t) {
   if (s.length !== t.length) return false;
 
